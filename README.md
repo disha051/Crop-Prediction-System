@@ -124,12 +124,7 @@ joblib
 - Multilingual support for farmers.
 - Location-based crop recommendations.
 
-## Project URL: https://crop-prediction-system1.streamlit.app/
-
-## 📄 License
-
-This project is developed for educational and academic purposes.
-
----
+## Project URL: 
+https://crop-prediction-system1.streamlit.app/
 
 **Note:** Crop recommendations are based on the predicted K-Means cluster and should be validated against local agricultural conditions before actual cultivation.
