@@ -124,13 +124,7 @@ joblib
 - Multilingual support for farmers.
 - Location-based crop recommendations.
 
-## 👩‍💻 Author
-
-**Disha Nandwana**
-
-MCA – Data Science and Analytics
-
-JECRC University, Jaipur
+## Project URL: https://crop-prediction-system1.streamlit.app/
 
 ## 📄 License
 
